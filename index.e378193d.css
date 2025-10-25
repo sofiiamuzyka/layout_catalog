@@ -1,0 +1,252 @@
+.site-header {
+  background: #fff;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0;
+  padding: 0 50px;
+  font-family: Roboto, sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  display: flex;
+  box-shadow: 0 2px 4px #0000000d;
+}
+
+.nav-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+}
+
+.nav-link {
+  color: #060b35;
+  text-transform: uppercase;
+  letter-spacing: 0;
+  line-height: 60px;
+  text-decoration: none;
+  display: inline-block;
+  position: relative;
+}
+
+.nav-link:visited {
+  color: #000;
+}
+
+.nav-item + .nav-item {
+  margin-left: 20px;
+}
+
+.nav-link--active {
+  color: #00acdc;
+}
+
+.nav-link--active:after {
+  content: "";
+  background-color: #00acdc;
+  border-radius: 8px;
+  width: 37px;
+  height: 4px;
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.nav-link:hover {
+  color: #00acdc;
+  position: relative;
+}
+
+.logo__img {
+  height: 40px;
+  display: block;
+}
+
+.card {
+  background-color: #fff;
+  border: 1px solid #f3f3f3;
+  border-radius: 5px;
+  flex-direction: column;
+  align-items: stretch;
+  width: 198px;
+  display: flex;
+}
+
+.card__thumb {
+  justify-content: center;
+  align-items: center;
+  width: 160px;
+  height: 134px;
+  margin: 32px 19px 0;
+  display: flex;
+}
+
+.card__thumb img {
+  object-fit: contain;
+  max-width: 100%;
+  max-height: 100%;
+}
+
+.card__title {
+  color: #060b35;
+  margin-top: 40px;
+  margin-left: 16px;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 18px;
+}
+
+.card__code {
+  margin-top: 4px;
+  margin-left: 16px;
+}
+
+.card__feedback {
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 16px;
+  display: flex;
+}
+
+.card__feedback-rating {
+  margin-left: 16px;
+}
+
+.card__feedback-reviews {
+  color: #060b35;
+  align-items: center;
+  margin-right: 16px;
+  display: flex;
+}
+
+.card__price {
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 24px;
+  display: flex;
+}
+
+.card__price-label {
+  margin-left: 16px;
+  font-size: 12px;
+  line-height: 18px;
+}
+
+.card__price-value {
+  text-align: right;
+  margin-right: 16px;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 18px;
+}
+
+.card__buy {
+  box-sizing: border-box;
+  text-align: center;
+  color: #fff;
+  text-transform: uppercase;
+  background-color: #00acdc;
+  border: 1px solid #0000;
+  border-radius: 5px;
+  justify-content: center;
+  align-items: center;
+  width: 166px;
+  height: 40px;
+  margin-top: 16px;
+  margin-left: 16px;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 16px;
+  text-decoration: none;
+  display: flex;
+}
+
+.card__buy:hover {
+  color: #00acdc;
+  background-color: #fff;
+  border: 1px solid #00acdc;
+}
+
+.stars {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+
+.stars__star {
+  background-image: url("star.fa806e3c.svg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  border-radius: .5px;
+  width: 16px;
+  height: 16px;
+  margin-right: 4px;
+}
+
+.stars__star:last-child {
+  margin-right: 0;
+}
+
+.stars--1 .stars__star:nth-child(-n+1), .stars--2 .stars__star:nth-child(-n+2), .stars--3 .stars__star:nth-child(-n+3), .stars--4 .stars__star:nth-child(-n+4), .stars--5 .stars__star:nth-child(-n+5) {
+  background-image: url("star-active.2be54011.svg");
+}
+
+.container {
+  --column-count: 1;
+  grid-template-columns: repeat(auto-fill, 200px);
+  grid-auto-flow: row;
+  justify-content: center;
+  gap: 46px 48px;
+  padding: 50px 40px;
+  display: grid;
+}
+
+@media (width >= 488px) {
+  .container {
+    --column-count: 2;
+  }
+}
+
+@media (width >= 768px) {
+  .container {
+    --column-count: 3;
+  }
+}
+
+@media (width >= 1024px) {
+  .container {
+    --column-count: 4;
+  }
+}
+
+.card {
+  transition: all .3s;
+}
+
+.card:hover {
+  transform: scale(1.2);
+}
+
+.card:hover .card__title {
+  color: #34568b;
+}
+
+html {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  letter-spacing: 0%;
+  color: #616070;
+  font-family: Roboto, sans-serif;
+  font-size: 10px;
+  font-weight: 400;
+  line-height: 14px;
+}
+/*# sourceMappingURL=index.e378193d.css.map */
